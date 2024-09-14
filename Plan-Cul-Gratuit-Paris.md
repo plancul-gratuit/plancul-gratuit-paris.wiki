@@ -48,11 +48,10 @@ A Paris, capitale de la gastronomie, le choix des restaurants est quasi infini. 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/zzGPlkVhFsM?si=0ilqkAkS8LyZwyYf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/zzGPlkVhFsM?si=0ilqkAkS8LyZwyYf" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+
+ 
+--
+<iframe width="720" height="405" src="https://www.youtube.com/embed/MUQfKFzIOeU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
 <h2>Où choper à Paris ?</h2>
 <h3>Les marchés de Noël</h3>
